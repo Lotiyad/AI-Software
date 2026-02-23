@@ -59,6 +59,37 @@ Create `EXPLANATION.md` (max 250 words) containing:
 - **Why does your fix solve it?**
 - **One realistic case / edge case your tests still don’t cover**
 
+## How to run tests locally
+
+1. Create a virtual environment (recommended):
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate   # Windows
+   # or: source .venv/bin/activate   # Linux/macOS
+   ```
+
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Run the test suite:
+   ```bash
+   pytest -v
+   ```
+
+## How to build and run tests with Docker
+
+1. Build the image:
+   ```bash
+   docker build -t ai-experts-assignment .
+   ```
+
+2. Run tests (the default CMD runs pytest):
+   ```bash
+   docker run ai-experts-assignment
+   ```
+
 ## Submission
 
 - Submit a public GitHub repository URL containing your solution to the Google form link provided.
